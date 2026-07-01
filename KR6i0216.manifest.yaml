@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR6i0216/v1
+canonical_location: https://kanripo.org/bkk/KR6i0216/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 長爪梵志請問經
+  identifiers:
+    alt_id:
+    - T14n0584
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T14/T14n0584.xml
+    old_id: T14n0584
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: 明
+  label: 明
+  source_xml_id: wit3
+- short: 宮
+  label: 宮
+  source_xml_id: wit4
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0216_000.yaml, hash: 'sha256:63764a1c9fa19908cb302262bebf7cd40f8ef75c3a21b1f4b96a4efcd89660e4'}
+  - {seq: 1, filename: KR6i0216_001.yaml, hash: 'sha256:6c80f22d82a431c9560248f1580508d35ba5a119090f9cfbee340544ee7e5903'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6i0216_001.markers.yaml, hash: 'sha256:9b4c90bc6d58f2549704d08a86a18dee30b1fd9c2b9b303237b7c37fb709a0df'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0216_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 969
+  label: 長爪梵志請問經
+  type: juan
+  level: 1
+hash: sha256:f5d55d0cc46c21a2b2d6138b32772d4d4e65c976755e5ce5aeb79fdc8c92767d
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

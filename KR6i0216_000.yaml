@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0216/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 長爪梵志請問經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T14/T14n0584.xml
+    old_id: T14n0584
+hash: sha256:63764a1c9fa19908cb302262bebf7cd40f8ef75c3a21b1f4b96a4efcd89660e4
