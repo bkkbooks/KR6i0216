@@ -31,9 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0216_000.yaml, hash: 'sha256:63764a1c9fa19908cb302262bebf7cd40f8ef75c3a21b1f4b96a4efcd89660e4'}
-  - {seq: 1, filename: KR6i0216_001.yaml, hash: 'sha256:6c80f22d82a431c9560248f1580508d35ba5a119090f9cfbee340544ee7e5903'}
+  - {seq: 1, filename: KR6i0216_001.yaml, hash: 'sha256:28d5bda43952937e4cdfd58b5211eef1d0cb895b3004f16fd86a300fe7babf8a'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0216_001.markers.yaml, hash: 'sha256:9b4c90bc6d58f2549704d08a86a18dee30b1fd9c2b9b303237b7c37fb709a0df'}
+  - {seq: 0, role: markers, filename: assets/KR6i0216_000.markers.yaml, hash: 'sha256:8bc171366f6dd75250846d1ec301224307481ee208bb2e5169e39b71219bf53b'}
+  - {seq: 1, role: markers, filename: assets/KR6i0216_001.markers.yaml, hash: 'sha256:b6b5ec8837c11e5a4f23bfb70efc3fda18f251fc57ca2f1860d702d98b1bdba8'}
 table_of_contents:
 - ref:
     seq: 1
@@ -45,7 +46,4 @@ table_of_contents:
   label: 長爪梵志請問經
   type: juan
   level: 1
-hash: sha256:f5d55d0cc46c21a2b2d6138b32772d4d4e65c976755e5ce5aeb79fdc8c92767d
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:03f93df9c2d8aa834762f45273a8b5925ac6a757a0188af90f138a1221ad2581
